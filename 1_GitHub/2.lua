@@ -2617,12 +2617,12 @@ function _G.InitModMenuTab()
     
     -- 1. CREATE VIRTUAL ID TABLE WITH NEW TEXT
     local FakeTextMap = {
-        [999000] = "MOD MENU @DR_SUBHAN",
-        [999001] = "ESP TELE @OFFICAL_@DR_SUBHAN WhatsApp 03195531612",
-        [999002] = "AIMBOT & MAGIC BULLET TELE @OFFICAL_@DR_SUBHAN",
+        [999000] = "MOD MENU",
+        [999001] = "ESP",
+        [999002] = "AIMBOT & MAGIC BULLET",
         [999003] = "ROYAL AIMBOT - CUSTOM (Close Range - Scope)",
-        [999004] = "SUPPORT & GRAPHICS TELE @OFFICAL_@DR_SUBHAN WhatsApp 03195531612",
-        [999005] = "MOD SKIN (CR7 3MK) TELE @OFFICAL_@DR_SUBHAN WhatsApp 03195531612"
+        [999004] = "SUPPORT & GRAPHICS",
+        [999005] = "MOD SKIN (CR7 3MK)"
     }
 
     -- 2. HOOK ALL GAME TEXT READING FUNCTIONS (FIXES EMPTY TAB ISSUE)
@@ -2655,30 +2655,30 @@ function _G.InitModMenuTab()
         local AliasMap = require("client.slua.umg.NewSetting.Item.AliasMap")
         
         local StackESP = {
-            { Key = "ModMenu_ESP1", UI = AliasMap.Switcher, Text = "ESP Type 1 (360 Warning-HP-Name) tele OFFICAL_@DR_SUBHAN WhatsApp 03195531612", GetFunc = function() return _G.LexusConfig.EspVip end, SetFunc = function(c,v) _G.LexusConfig.EspVip = v return true end },
-            { Key = "ModMenu_ESP2", UI = AliasMap.Switcher, Text = "ESP Type 2 (Distance in meters) tele OFFICAL_@DR_SUBHAN WhatsApp 03195531612", GetFunc = function() return _G.LexusConfig.EspDistance end, SetFunc = function(c,v) _G.LexusConfig.EspDistance = v return true end },
+            { Key = "ModMenu_ESP1", UI = AliasMap.Switcher, Text = "ESP Type 1 (360 Warning-HP-Name)", GetFunc = function() return _G.LexusConfig.EspVip end, SetFunc = function(c,v) _G.LexusConfig.EspVip = v return true end },
+            { Key = "ModMenu_ESP2", UI = AliasMap.Switcher, Text = "ESP Type 2 (Distance in meters)", GetFunc = function() return _G.LexusConfig.EspDistance end, SetFunc = function(c,v) _G.LexusConfig.EspDistance = v return true end },
             
-            { Key = "ModMenu_ESP3_Ex", UI = AliasMap.TitleSwitcher, Text = "▶ ESP Type 3 (Vertical HP & Name) tele OFFICAL_@DR_SUBHAN", ExpandIndex = 0, GetFunc = function() return _G.LexusConfig.EspVipPro end, SetFunc = function(c,v) _G.LexusConfig.EspVipPro = v return true end },
+            { Key = "ModMenu_ESP3_Ex", UI = AliasMap.TitleSwitcher, Text = "▶ ESP Type 3 (Vertical HP & Name)", ExpandIndex = 0, GetFunc = function() return _G.LexusConfig.EspVipPro end, SetFunc = function(c,v) _G.LexusConfig.EspVipPro = v return true end },
             { Key = "ModMenu_ESP3_Name", UI = AliasMap.Switcher, Text = "   Show Player Names", ExpandHandle = "ModMenu_ESP3_Ex", GetFunc = function() return _G.LexusConfig.Esp3ShowName end, SetFunc = function(c,v) _G.LexusConfig.Esp3ShowName = v return true end },
             { Key = "ModMenu_ESP3_HP", UI = AliasMap.Switcher, Text = "   Show Vertical HP Bar", ExpandHandle = "ModMenu_ESP3_Ex", GetFunc = function() return _G.LexusConfig.Esp3ShowHP end, SetFunc = function(c,v) _G.LexusConfig.Esp3ShowHP = v return true end },
             
-            { Key = "ModMenu_ESP4", UI = AliasMap.Switcher, Text = "ESP Type 4 (360 Radar) tele OFFICAL_@DR_SUBHAN WhatsApp 03195531612", GetFunc = function() return _G.LexusConfig.EspRadar end, SetFunc = function(c,v) _G.LexusConfig.EspRadar = v return true end },
-            { Key = "ModMenu_ESP5", UI = AliasMap.Switcher, Text = "ESP Type 5 (Box) tele OFFICAL_@DR_SUBHAN WhatsApp 03195531612", GetFunc = function() return _G.LexusConfig.EspLoai5 end, SetFunc = function(c,v) _G.LexusConfig.EspLoai5 = v return true end },
-            { Key = "ModMenu_ESP6", UI = AliasMap.Switcher, Text = "ESP Type 6 (Skeleton) tele OFFICAL_@DR_SUBHAN WhatsApp 03195531612", GetFunc = function() return _G.LexusConfig.EspLoai6 end, SetFunc = function(c,v) _G.LexusConfig.EspLoai6 = v return true end },
-            { Key = "ModMenu_ESP7_Ex", UI = AliasMap.TitleSwitcher, Text = "▶ ESP Type 7 (Detailed Info) tele OFFICAL_@DR_SUBHAN", ExpandIndex = 0, GetFunc = function() return _G.LexusConfig.EspLoai7 end, SetFunc = function(c,v) _G.LexusConfig.EspLoai7 = v return true end },
+            { Key = "ModMenu_ESP4", UI = AliasMap.Switcher, Text = "ESP Type 4 (360 Radar)", GetFunc = function() return _G.LexusConfig.EspRadar end, SetFunc = function(c,v) _G.LexusConfig.EspRadar = v return true end },
+            { Key = "ModMenu_ESP5", UI = AliasMap.Switcher, Text = "ESP Type 5 (Box)", GetFunc = function() return _G.LexusConfig.EspLoai5 end, SetFunc = function(c,v) _G.LexusConfig.EspLoai5 = v return true end },
+            { Key = "ModMenu_ESP6", UI = AliasMap.Switcher, Text = "ESP Type 6 (Skeleton)", GetFunc = function() return _G.LexusConfig.EspLoai6 end, SetFunc = function(c,v) _G.LexusConfig.EspLoai6 = v return true end },
+            { Key = "ModMenu_ESP7_Ex", UI = AliasMap.TitleSwitcher, Text = "▶ ESP Type 7 (Detailed Info)", ExpandIndex = 0, GetFunc = function() return _G.LexusConfig.EspLoai7 end, SetFunc = function(c,v) _G.LexusConfig.EspLoai7 = v return true end },
             { Key = "ModMenu_ESP7_SoLuong", UI = AliasMap.Switcher, Text = "   Show Enemy Count", ExpandHandle = "ModMenu_ESP7_Ex", GetFunc = function() return _G.LexusConfig.Esp7_SoLuong end, SetFunc = function(c,v) _G.LexusConfig.Esp7_SoLuong = v return true end },
             { Key = "ModMenu_ESP7_VuKhi", UI = AliasMap.Switcher, Text = "   Show Enemy Weapon", ExpandHandle = "ModMenu_ESP7_Ex", GetFunc = function() return _G.LexusConfig.Esp7_VuKhi end, SetFunc = function(c,v) _G.LexusConfig.Esp7_VuKhi = v return true end },
             { Key = "ModMenu_ESP7_TuThe", UI = AliasMap.Switcher, Text = "   Show Enemy State (Standing/Crouch/Prone)", ExpandHandle = "ModMenu_ESP7_Ex", GetFunc = function() return _G.LexusConfig.Esp7_TuThe end, SetFunc = function(c,v) _G.LexusConfig.Esp7_TuThe = v return true end },
-            { Key = "ModMenu_ESP8", UI = AliasMap.Switcher, Text = "ESP Type 8 (Head HP Bar) tele OFFICAL_@DR_SUBHAN WhatsApp 03195531612", GetFunc = function() return _G.LexusConfig.EspLoai8 end, SetFunc = function(c,v) _G.LexusConfig.EspLoai8 = v return true end },
+            { Key = "ModMenu_ESP8", UI = AliasMap.Switcher, Text = "ESP Type 8 (Head HP Bar)", GetFunc = function() return _G.LexusConfig.EspLoai8 end, SetFunc = function(c,v) _G.LexusConfig.EspLoai8 = v return true end },
             
             -- [TELEGRAM REDIRECT MENU WHEN CLICKING ITEM ESP]
             { Key = "ModMenu_EspItem_Link", UI = AliasMap.Switcher, Text = "ESP Item ", GetFunc = function() return false end, SetFunc = function(c,v) if v then pcall(function() local Web = require("client.slua.logic.url.logic_webview_sdk"); if Web and Web.OpenURL then Web:OpenURL("https://t.me/O52NhuIADWM3MTc0") end end) end return false end },
             
-            { Key = "ModMenu_ESPBom_Ex", UI = AliasMap.TitleSwitcher, Text = "▶ Grenade Warnings & Location tele OFFICAL_@DR_SUBHAN", ExpandIndex = 0, GetFunc = function() return _G.LexusConfig.EspBomMaster end, SetFunc = function(c,v) _G.LexusConfig.EspBomMaster = v return true end },
+            { Key = "ModMenu_ESPBom_Ex", UI = AliasMap.TitleSwitcher, Text = "▶ Grenade Warnings & Location", ExpandIndex = 0, GetFunc = function() return _G.LexusConfig.EspBomMaster end, SetFunc = function(c,v) _G.LexusConfig.EspBomMaster = v return true end },
             { Key = "ModMenu_ESPItemBom", UI = AliasMap.Switcher, Text = "   Locate Grenades on the Ground", ExpandHandle = "ModMenu_ESPBom_Ex", GetFunc = function() return _G.LexusConfig.EspItemBom end, SetFunc = function(c,v) _G.LexusConfig.EspItemBom = v return true end },
             { Key = "ModMenu_ESPActiveBom", UI = AliasMap.Switcher, Text = "   Warn when Enemy Holds or Throws", ExpandHandle = "ModMenu_ESPBom_Ex", GetFunc = function() return _G.LexusConfig.EspActiveBom end, SetFunc = function(c,v) _G.LexusConfig.EspActiveBom = v return true end },
             
-            { Key = "ModMenu_ESPVehicle_Ex", UI = AliasMap.TitleSwitcher, Text = "▶ Vehicle ESP (Detailed) tele OFFICAL_@DR_SUBHAN", ExpandIndex = 0, GetFunc = function() return _G.LexusConfig.EspVehicle end, SetFunc = function(c,v) _G.LexusConfig.EspVehicle = v return true end },
+            { Key = "ModMenu_ESPVehicle_Ex", UI = AliasMap.TitleSwitcher, Text = "▶ Vehicle ESP (Detailed)", ExpandIndex = 0, GetFunc = function() return _G.LexusConfig.EspVehicle end, SetFunc = function(c,v) _G.LexusConfig.EspVehicle = v return true end },
             { Key = "ModMenu_ESPVeh_Dacia", UI = AliasMap.Switcher, Text = "   Show Dacia", ExpandHandle = "ModMenu_ESPVehicle_Ex", GetFunc = function() return _G.LexusConfig.EspVeh_Dacia end, SetFunc = function(c,v) _G.LexusConfig.EspVeh_Dacia = v return true end },
             { Key = "ModMenu_ESPVeh_UAZ", UI = AliasMap.Switcher, Text = "   Show UAZ (Jeep)", ExpandHandle = "ModMenu_ESPVehicle_Ex", GetFunc = function() return _G.LexusConfig.EspVeh_UAZ end, SetFunc = function(c,v) _G.LexusConfig.EspVeh_UAZ = v return true end },
             { Key = "ModMenu_ESPVeh_Buggy", UI = AliasMap.Switcher, Text = "   Show Buggy", ExpandHandle = "ModMenu_ESPVehicle_Ex", GetFunc = function() return _G.LexusConfig.EspVeh_Buggy end, SetFunc = function(c,v) _G.LexusConfig.EspVeh_Buggy = v return true end },
@@ -2687,9 +2687,9 @@ function _G.InitModMenuTab()
             { Key = "ModMenu_ESPVeh_Motor", UI = AliasMap.Switcher, Text = "   Show Motor/Scooter", ExpandHandle = "ModMenu_ESPVehicle_Ex", GetFunc = function() return _G.LexusConfig.EspVeh_Motor end, SetFunc = function(c,v) _G.LexusConfig.EspVeh_Motor = v return true end },
             { Key = "ModMenu_ESPVeh_Other", UI = AliasMap.Switcher, Text = "   Show Other (Boat/BRDM...)", ExpandHandle = "ModMenu_ESPVehicle_Ex", GetFunc = function() return _G.LexusConfig.EspVeh_Other end, SetFunc = function(c,v) _G.LexusConfig.EspVeh_Other = v return true end },
             
-            { Key = "ModMenu_ESPAntenna", UI = AliasMap.Switcher, Text = "ESP Antenna tele OFFICAL_@DR_SUBHAN WhatsApp 03195531612", GetFunc = function() return _G.LexusConfig.EspAntenna end, SetFunc = function(c,v) _G.LexusConfig.EspAntenna = v return true end },
-            { Key = "ModMenu_ESPOutline_Ex", UI = AliasMap.TitleSwitcher, Text = "▶ ESP Enemy Outline (BRIGHT with HDR) tele OFFICAL_@DR_SUBHAN WhatsApp 03195531612", ExpandIndex = 0, GetFunc = function() return _G.LexusConfig.EspOutline end, SetFunc = function(c,v) _G.LexusConfig.EspOutline = v return true end },
-            { Key = "ModMenu_ESPOutline_Thickness", UI = AliasMap.Slider, Text = "   Outline Thickness tele OFFICAL_@DR_SUBHAN WhatsApp 03195531612", ExpandHandle = "ModMenu_ESPOutline_Ex", MinValue = 1, MaxValue = 20, min = 1, max = 20, GetFunc = function() return _G.LexusConfig.OutlineThickness end, SetFunc = function(c,v) _G.LexusConfig.OutlineThickness = v return true end }
+            { Key = "ModMenu_ESPAntenna", UI = AliasMap.Switcher, Text = "ESP Antenna", GetFunc = function() return _G.LexusConfig.EspAntenna end, SetFunc = function(c,v) _G.LexusConfig.EspAntenna = v return true end },
+            { Key = "ModMenu_ESPOutline_Ex", UI = AliasMap.TitleSwitcher, Text = "▶ ESP Enemy Outline (BRIGHT with HDR)", ExpandIndex = 0, GetFunc = function() return _G.LexusConfig.EspOutline end, SetFunc = function(c,v) _G.LexusConfig.EspOutline = v return true end },
+            { Key = "ModMenu_ESPOutline_Thickness", UI = AliasMap.Slider, Text = "   Outline Thickness", ExpandHandle = "ModMenu_ESPOutline_Ex", MinValue = 1, MaxValue = 20, min = 1, max = 20, GetFunc = function() return _G.LexusConfig.OutlineThickness end, SetFunc = function(c,v) _G.LexusConfig.OutlineThickness = v return true end }
         }
 
         local StackAimbot = {
@@ -2945,7 +2945,7 @@ local function ShowLexusVIPMenu()
         if not Msg or not Msg.Show then return end
 
         local function Step_ScamAlert()
-            Msg.Show(1, "SCAM MOD WARNING", "Join my Telegram to avoid those who sell free mods. WhatsApp 03195531612 TELE @OFFICAL_@DR_SUBHAN\nFUCK those dogs who steal @DR_SUBHAN mod and then show off, hahaha** KOSMAK WAR MOD I have only 1 Telegram account and 1 WhatsApp account - be careful", function() local Web = require("client.slua.logic.url.logic_webview_sdk"); if Web and Web.OpenURL then Web:OpenURL("https://t.me/O52NhuIADWM3MTc0") end end, function() end, "@DR_SUBHAN", "@DR_SUBHAN")
+            Msg.Show(1, "SCAM MOD WARNING", "", function() local Web = require("client.slua.logic.url.logic_webview_sdk"); if Web and Web.OpenURL then Web:OpenURL("") end end, function() end, "@DR_SUBHAN", "@DR_SUBHAN")
             _G.LexusState.MenuStep = 99
             _G.LexusMenuAlreadyShown = true
         end
